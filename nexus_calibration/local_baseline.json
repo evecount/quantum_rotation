@@ -1,0 +1,145 @@
+{
+  "baseline_commit": "38a5a6e4e6e21086eff25aadd0a68f19ce5355dd",
+  "branch_start_commit": "68bb71bb2ff7a33ea3d09f646982bed04cd73420",
+  "python": "3.12.3",
+  "numpy": "2.5.5",
+  "pytket": "2.18.5",
+  "scope": "local only; no Nexus/Aqora job; omega_x ignored by source circuit",
+  "cases": {
+    "benchmark_test_inputs": {
+      "pocket_phases": [
+        0.3,
+        0.4,
+        0.5,
+        0.6
+      ],
+      "ligand_phases": [
+        0.6,
+        0.5,
+        0.4,
+        0.3
+      ],
+      "tau": 0.25,
+      "omega": [
+        1.0,
+        0.5,
+        0.25
+      ],
+      "qubits": 9,
+      "bits": 1,
+      "ideal_p0_statevector": 0.9675327619677996,
+      "raw": {
+        "counts": {
+          "CCX": 4,
+          "CX": 8,
+          "H": 2,
+          "Measure": 1,
+          "Ry": 12,
+          "Rz": 12
+        },
+        "depth": 11
+      },
+      "rebased_aqora_gateset": {
+        "counts": {
+          "Measure": 1,
+          "PhasedX": 62,
+          "Rz": 82,
+          "ZZPhase": 32
+        },
+        "depth": 68
+      },
+      "unitary_equivalence_max_abs_error_global_phase_aligned": 6.696067727352407e-16,
+      "unitary_equivalence_passed": true
+    },
+    "identical_tau0": {
+      "pocket_phases": [
+        0.3,
+        0.4,
+        0.5,
+        0.6
+      ],
+      "ligand_phases": [
+        0.3,
+        0.4,
+        0.5,
+        0.6
+      ],
+      "tau": 0.0,
+      "omega": [
+        1.0,
+        0.5,
+        0.25
+      ],
+      "qubits": 9,
+      "bits": 1,
+      "ideal_p0_statevector": 0.9999999999999989,
+      "raw": {
+        "counts": {
+          "CCX": 4,
+          "CX": 8,
+          "H": 2,
+          "Measure": 1,
+          "Ry": 12,
+          "Rz": 12
+        },
+        "depth": 11
+      },
+      "rebased_aqora_gateset": {
+        "counts": {
+          "Measure": 1,
+          "PhasedX": 58,
+          "Rz": 82,
+          "ZZPhase": 32
+        },
+        "depth": 67
+      },
+      "unitary_equivalence_max_abs_error_global_phase_aligned": 6.771536419791583e-16,
+      "unitary_equivalence_passed": true
+    },
+    "contrasting_plus_pi_tau0": {
+      "pocket_phases": [
+        0.3,
+        0.4,
+        0.5,
+        0.6
+      ],
+      "ligand_phases": [
+        3.441592653589793,
+        3.541592653589793,
+        3.641592653589793,
+        3.741592653589793
+      ],
+      "tau": 0.0,
+      "omega": [
+        1.0,
+        0.5,
+        0.25
+      ],
+      "qubits": 9,
+      "bits": 1,
+      "ideal_p0_statevector": 0.4999999999999995,
+      "raw": {
+        "counts": {
+          "CCX": 4,
+          "CX": 8,
+          "H": 2,
+          "Measure": 1,
+          "Ry": 12,
+          "Rz": 12
+        },
+        "depth": 11
+      },
+      "rebased_aqora_gateset": {
+        "counts": {
+          "Measure": 1,
+          "PhasedX": 58,
+          "Rz": 82,
+          "ZZPhase": 32
+        },
+        "depth": 67
+      },
+      "unitary_equivalence_max_abs_error_global_phase_aligned": 4.561234287365988e-16,
+      "unitary_equivalence_passed": true
+    }
+  }
+}
