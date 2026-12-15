@@ -19,11 +19,17 @@ Data: `ibm_parity_rerun_2026-12-15.json`.
 
 An earlier attempt on 4 December 2026, without those equivalence and mapping checks, returned a control below its test. It is inconclusive, because the executed circuit cannot be proven to be the designed circuit, and is not interpreted as a result.
 
-## Quantinuum Nexus emulator pilot, 11 December 2026
+## Quantinuum Nexus emulator runs
 
-One H2-Emulator pilot of the nine-qubit benchmark circuit at tau = 0.25, 100 shots: counts 0 = 97, 1 = 3; P(0) = 0.97, ideal 0.96753, Wilson 95% interval 0.9155-0.9897. This was an emulator pipeline check that the circuit compiles and runs cleanly in that environment. It is not hardware, not a noise ceiling, and not a performance claim.
+Pilot, 11 December 2026: one H2-Emulator pilot of the nine-qubit benchmark circuit at tau = 0.25, 100 shots: counts 0 = 97, 1 = 3; P(0) = 0.97, ideal 0.96753, Wilson 95% interval 0.9155-0.9897. This was an emulator pipeline check that the circuit compiles and runs cleanly in that environment. It is not hardware, not a noise ceiling, and not a performance claim.
 
 Data: `nexus_pilot_2026-12-11.json`.
+
+Identical-pair control, 15 December 2026: the repository `identical_tau0` nine-qubit SWAP-test circuit, pocket and ligand phases [0.3, 0.4, 0.5, 0.6], tau = 0, omega = (1.0, 0.5, 0.25), run once on H2-Emulator in the Q-Rotate Nexus Calibration project, 1,024 shots. Counts 0 = 992, 1 = 32; P(0) = 0.96875, ideal 1.0, Wilson 95% interval 0.956217866916015-0.9777783167964686, Clopper-Pearson 95% interval 0.956169020616092-0.9785288490256405. Exactly one compile job (394f42c6-fe33-4e1c-9f90-1262ce96c9bd) and one execute job (2c0cc87c-2e58-4703-bd44-8e09e2c27273); no hardware. This is an emulator control only, not a noise ceiling and not a performance claim.
+
+Case note: identical phases at tau = 0.25 in the repository give ideal P(0) = 0.9916602311276639, which is a different case from the benchmark-rotation value 0.992157428405. That tau = 0.25 identical case was not submitted here.
+
+Data: `nexus_control_2026-12-15.json`.
 
 ## What this shows, and what it does not
 
